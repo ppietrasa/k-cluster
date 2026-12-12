@@ -20,7 +20,7 @@ spec:
         - volumeMounts:
             - name: linkding-data-vol
               mountPath: /nirvana
-    volumes:
-      - name: linkding-data-vol
-        persistentVolumeClaim:
-          claimName: linkding-data-pvc
+      volumes:
+        - name: linkding-data-vol
+          persistentVolumeClaim:
+            claimName: linkding-data-pvc
