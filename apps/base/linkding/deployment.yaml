@@ -25,6 +25,8 @@ spec:
             - name: linkding-data-vol
               mountPath: /etc/linkding/data
           securityContext:
+            # check with `grep '^NoNewPrivs' /proc/self/status`
+            # should be 1
             allowPrivilegeEscalation: false
       volumes:
         - name: linkding-data-vol
