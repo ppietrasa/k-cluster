@@ -13,9 +13,9 @@ spec:
         app: linkding
     spec:
       securityContext:
-        runAsUser: 1000
-        runAsGroup: 1000
-        fsGroup: 1000
+        runAsUser: www-data
+        runAsGroup: www-data
+        fsGroup: www-data
       containers:
         - name: linkding
           image: sissbruecker/linkding:1.31.0
