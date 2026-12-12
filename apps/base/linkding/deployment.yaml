@@ -17,7 +17,7 @@ spec:
           image: sissbruecker/linkding:1.31.0
           ports:
             - containerPort: 9090
-        - volumeMounts:
+          volumeMounts:
             - name: linkding-data-vol
               mountPath: /nirvana
       volumes:
