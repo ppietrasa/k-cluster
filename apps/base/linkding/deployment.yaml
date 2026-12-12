@@ -19,7 +19,7 @@ spec:
             - containerPort: 9090
           volumeMounts:
             - name: linkding-data-vol
-              mountPath: /nirvana
+              mountPath: /etc/linkding/data
       volumes:
         - name: linkding-data-vol
           persistentVolumeClaim:
