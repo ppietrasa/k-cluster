@@ -3,3 +3,5 @@ kind: Kustomization
 namespace: newt
 resources:
   - namespace.yaml
+  - repository.yaml
+  - release.yaml
