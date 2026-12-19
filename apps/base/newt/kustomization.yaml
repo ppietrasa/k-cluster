@@ -3,6 +3,3 @@ kind: Kustomization
 namespace: newt
 resources:
   - namespace.yaml
-  - service-account.yaml
-  - service.yaml
-  - deployment.yaml
