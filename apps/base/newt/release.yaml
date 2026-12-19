@@ -22,6 +22,8 @@ spec:
     mode: enabled
   values:
     newtInstances:
-      - acceptClients: true
+      - name: main-tunnel
+        enabled: true
+        acceptClients: true
         auth:
           existingSecretName: newt-main-tunnel-auth
