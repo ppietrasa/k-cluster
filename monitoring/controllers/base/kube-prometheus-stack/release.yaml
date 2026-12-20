@@ -28,3 +28,10 @@ spec:
   values:
     grafana:
       adminPassword: dummy
+      ingressClassName: traefik
+      ingress:
+        enabled: true
+        hosts:
+          - grafana.dom
+        paths:
+          - /
