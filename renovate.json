@@ -3,7 +3,7 @@
   "extends": [
     "config:recommended"
   ],
-  "k-cluster" : {
+  "kubernetes" : {
     "fileMatch": [
       "\\.yaml$"
     ]
