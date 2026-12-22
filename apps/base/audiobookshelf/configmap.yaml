@@ -3,6 +3,7 @@ data:
   NODE_ENV: production
   RATE_LIMIT_AUTH_MAX: "20"
   PORT: "3005"
+  SSRF_REQUEST_FILTER_WHITELIST: audiobookshelf.dom, abs.dom
 kind: ConfigMap
 metadata:
   name: audiobookshelf-env
