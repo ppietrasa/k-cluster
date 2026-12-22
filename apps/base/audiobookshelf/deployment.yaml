@@ -31,12 +31,15 @@ spec:
           - name: audiobookshelf-data-vol
             mountPath: /config
             subPath: config
+          - name: audiobookshelf-data-vol
             mountPath: /metadata
             subPath: metadata
-            mountPath: /audiobooks
-            subPath: audiobooks
-            mountPath: /podcasts
-            subPath: podcasts
+         #- name: audiobookshelf-data-vol
+         #  mountPath: /audiobooks
+         #  subPath: audiobooks
+         #- name: audiobookshelf-data-vol
+         #  mountPath: /podcasts
+         #  subPath: podcasts
       volumes:
         - name: audiobookshelf-data-vol
           persistentVolumeClaim:
