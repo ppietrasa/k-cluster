@@ -15,9 +15,15 @@ spec:
       labels:
         app: audiobookshelf
     spec:
+      securityContext:
+        runAsUser: 1000
+        runAsGroup: 1000
+        fsGroup: 1000
       containers:
       - image: ghcr.io/advplyr/audiobookshelf:3.0.0
         name: audiobookshelf
+        securityContext:
+          allowPrivilegeEscalation: false
         envFrom:
           - configMapRef:
               name: audiobookshelf-env
