@@ -28,19 +28,19 @@ spec:
           - configMapRef:
               name: audiobookshelf-env
         volumeMounts:
-          - name: audiobookshelf-data
+          - name: audiobookshelf-data-vol
             mountPath: /config
             subPath: config
-          - name: audiobookshelf-data
-            mountPath: /metadata
-            subPath: metadata
-          - name: audiobookshelf-data
-            mountPath: /audiobooks
-            subPath: audiobooks
-          - name: audiobookshelf-data
-            mountPath: /podcasts
-            subPath: podcasts
+         #- name: audiobookshelf-data
+         #  mountPath: /metadata
+         #  subPath: metadata
+         #- name: audiobookshelf-data
+         #  mountPath: /audiobooks
+         #  subPath: audiobooks
+         #- name: audiobookshelf-data
+         #  mountPath: /podcasts
+         #  subPath: podcasts
       volumes:
-        - name: audiobookshelf-data
+        - name: audiobookshelf-data-vol
           persistentVolumeClaim:
             claimName: audiobookshelf-data-pvc
