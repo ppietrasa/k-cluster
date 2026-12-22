@@ -1,0 +1,27 @@
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: audiobookshelf
+  namespace: audiobookshelf
+spec:
+  rules:
+  - host: abs.dom
+    http:
+      paths:
+      - backend:
+          service:
+            name: audiobookshelf
+            port:
+              number: 3005
+        path: /
+        pathType: Prefix
+  - host: audiobookshelf.dom
+    http:
+      paths:
+      - backend:
+          service:
+            name: audiobookshelf
+            port:
+              number: 3005
+        path: /
+        pathType: Prefix
