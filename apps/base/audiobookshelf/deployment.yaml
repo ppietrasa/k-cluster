@@ -36,5 +36,5 @@ spec:
             subPath: podcasts
   volumes:
     - name: audiobookshelf-data
-    - persistenVolumeClaim:
+      persistenVolumeClaim:
         claimName: audiobookshelf-data-pvc
