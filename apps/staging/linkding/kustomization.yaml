@@ -3,7 +3,6 @@ kind: Kustomization
 namespace: linkding
 resources:
   - ../../base/linkding
-  - test-secret.yaml
   - ld-secret.yaml
   - ingress.yaml
 
